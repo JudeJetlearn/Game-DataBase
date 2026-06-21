@@ -1,0 +1,30 @@
+.input-box{
+    width: 1000px;
+    border-radius: 5px;
+}
+
+.button-style{
+    background-color: lime;
+    color: black;
+    border: 2px green solid;
+    border-radius: 5px;
+    width: 1000px;
+    height: 40px;
+}
+
+.margin1{
+    margin-top: 1%;
+}
+.margin2{
+    margin-top: 3%;
+}
+
+footer{
+    margin-top: 20%;
+}
+
+.archivor{
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
